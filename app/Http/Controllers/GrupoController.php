@@ -9,11 +9,13 @@ class GrupoController extends Controller
     public function index()
     {
         return view('kwamis', [
-            'grupo' => 'Grupo 1',
+            'grupo' => 'Grupo 1 kwamis',
             'tema' => 'Kwamis de Miraculous Ladybug',
             'integrantes' => [
                 'Nicol',
+                'tikki',
+                'plag',
             ]
-        ]);
+        ]);g
     }
 }
