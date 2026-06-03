@@ -16,6 +16,6 @@ class GrupoController extends Controller
                 'tikki',
                 'plag',
             ]
-        ]);g
+        ]);
     }
 }
